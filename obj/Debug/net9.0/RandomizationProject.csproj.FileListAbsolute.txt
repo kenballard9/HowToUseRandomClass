@@ -1,0 +1,14 @@
+C:\Users\kenba\Documents\Projects\RandomizationProject\bin\Debug\net9.0\RandomizationProject.exe
+C:\Users\kenba\Documents\Projects\RandomizationProject\bin\Debug\net9.0\RandomizationProject.deps.json
+C:\Users\kenba\Documents\Projects\RandomizationProject\bin\Debug\net9.0\RandomizationProject.runtimeconfig.json
+C:\Users\kenba\Documents\Projects\RandomizationProject\bin\Debug\net9.0\RandomizationProject.dll
+C:\Users\kenba\Documents\Projects\RandomizationProject\bin\Debug\net9.0\RandomizationProject.pdb
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.AssemblyInfoInputs.cache
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.AssemblyInfo.cs
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.csproj.CoreCompileInputs.cache
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.dll
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\refint\RandomizationProject.dll
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.pdb
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\RandomizationProject.genruntimeconfig.cache
+C:\Users\kenba\Documents\Projects\RandomizationProject\obj\Debug\net9.0\ref\RandomizationProject.dll
